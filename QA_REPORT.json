@@ -1,0 +1,63 @@
+{
+  "total_prompts": 240,
+  "by_dimension": {
+    "D01": 30,
+    "D02": 30,
+    "D03": 30,
+    "D04": 30,
+    "D05": 30,
+    "D06": 30,
+    "D07": 30,
+    "D08": 30
+  },
+  "by_difficulty": {
+    "easy": 52,
+    "medium": 100,
+    "hard": 88
+  },
+  "by_dimension_and_difficulty": {
+    "D01": {
+      "easy": 9,
+      "medium": 11,
+      "hard": 10
+    },
+    "D02": {
+      "medium": 15,
+      "easy": 8,
+      "hard": 7
+    },
+    "D03": {
+      "easy": 8,
+      "hard": 12,
+      "medium": 10
+    },
+    "D04": {
+      "easy": 4,
+      "medium": 12,
+      "hard": 14
+    },
+    "D05": {
+      "hard": 11,
+      "medium": 17,
+      "easy": 2
+    },
+    "D06": {
+      "hard": 17,
+      "medium": 13
+    },
+    "D07": {
+      "easy": 10,
+      "medium": 13,
+      "hard": 7
+    },
+    "D08": {
+      "medium": 9,
+      "easy": 11,
+      "hard": 10
+    }
+  },
+  "id_uniqueness_check": "OK",
+  "em_dash_check": "OK",
+  "schema_completeness_check": "OK",
+  "issues": []
+}
